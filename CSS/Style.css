@@ -129,11 +129,22 @@ li {
     margin: 8px 0 8px 4px;
 }
 
-#boxsort{ text-align:center;}
+#boxsort{ 
+    text-align:center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#boxsort .box_inicio {
+    display: flex;
+    flex-direction: column;
+}
+
+#boxsort .box_inicio .hiper { width: 500px; }
 
 /* se crea la clase "box_inicio" para que se ocupe de posisionar el contenido de las opciones*/
 .box_inicio {
-    max-width:500px; 
     height:auto; 
     display:inline-block; 
     margin:20px 60px;
