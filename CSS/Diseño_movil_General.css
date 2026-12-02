@@ -33,10 +33,9 @@
     /* se crea la clase "box_inicio" para que se ocupe de posisionar el contenido de las opciones*/
     .box_inicio {
         width: 110px !important;
-        margin: 16px 20px !important; 
+        margin: 16px 0 !important;
+        align-items: center !important;
     }
-
-    .box_inicio { align-items: center !important; }
 
     .box_inicio .hiper { 
         font-size: 10px !important;
