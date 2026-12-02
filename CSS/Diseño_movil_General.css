@@ -1,0 +1,63 @@
+/* ********************************* */
+/*  Diseños para Moviles (426 x 790) */
+/* ********************************* */
+
+/*Con la linea para que se adapte a la pantalla en la que se encuentra, el tamaño para el Movil es (max-width:426px), sin es linea el tamaño para Movil es (max-width:980px)*/
+
+/* defino que solo altere estos elementos cuando la pantalla del dispositivo sea un telefono */
+@media screen and (max-width: 600px) and (orientation: portrait), screen and (max-width: 900px) and (orientation: landscape) {
+
+    /* ******************* */
+    /*  Diseños generales  */
+    /* ******************* */
+
+    header { height: 25px !important; }
+
+    /* esta ID evita que el borde golpee debajo de objetos flotantes */
+    #content {
+        font-size: 12px !important;
+        margin:20px !important; /*(arriba y abajo │ derecha y izquierda)*/
+    }
+
+    /* evitar que los titulos se expandan fuera del contenido */
+    h1 { font-size: 20px !important; }
+
+    /* evitar que los titulos se expandan fuera del contenido */
+    h2 {
+        font-size: 20px !important;
+        margin: 12px 0 0 0 !important;
+    }
+
+    #boxsort { justify-content: space-around !important; }
+
+    /* se crea la clase "box_inicio" para que se ocupe de posisionar el contenido de las opciones*/
+    .box_inicio {
+        width: 110px !important;
+        margin: 16px 20px !important; 
+    }
+
+    .box_inicio { align-items: center !important; }
+
+    .box_inicio .hiper { 
+        font-size: 10px !important;
+        width: 135px !important; 
+    }
+
+    /* se crea la clase "right" para que se ocupe de posisionar la imagen a la derecha*/
+    .screenshot { max-width:100% !important; }
+
+    /* ************** */
+    /*  FINAL CUADRO  */
+    /* ************** */
+
+    /* defino que solo la clase "copyright" dentro del bloque con la etiqueta "section" tendra tendra ciertas caracteristicas */
+    section .copyright { font-size: 15px !important; } /* defino el tamaño del texto*/
+   
+    /* defino que solo la clase "enlace" dentro del bloque con la etiqueta "section" tendra tendra ciertas caracteristicas */
+    section .enlace { width: 30px !important; } /* ajusto el tamaño que tendra esta clase */
+}
+
+/* defino que solo altere estos elementos cuando la pantalla del dispositivo sea un telefono y que este en vertical*/
+@media screen and (max-width: 900px) and (orientation: landscape) {
+    
+}
